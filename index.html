@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Expense Hub</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <nav class="topbar" aria-label="Primary navigation">
+          <div class="brand">Travel Expense Hub</div>
+          <div class="nav-links">
+            <a href="#travelers">Travelers</a>
+            <a href="#trips">Trips</a>
+            <a href="#reports">Reports</a>
+          </div>
+        </nav>
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Company travel command center</p>
+            <h1>Monitor every traveler, trip, receipt, approval, and annual expense in one hub.</h1>
+            <p class="hero-copy">Give finance, operations, and team leaders a shared view of travel readiness, budgets, policy compliance, reimbursement status, and year-to-date reporting.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#trips">Review active trips</a>
+              <a class="button secondary" href="#reports">View annual report</a>
+            </div>
+          </div>
+          <aside class="approval-card" aria-label="Approval summary">
+            <span>Approval queue</span><strong>14</strong><p>reports awaiting manager or finance review</p>
+            <div class="progress"><span style="width: 72%"></span></div><small>72% processed within SLA</small>
+          </aside>
+        </div>
+      </section>
+
+      <section class="metrics" id="metrics"></section>
+      <section class="content-grid">
+        <div class="panel" id="travelers"><div class="section-heading"><p class="eyebrow">Traveler intelligence</p><h2>Traveler directory</h2></div><div class="traveler-list" data-travelers></div></div>
+        <aside class="panel policy-panel"><div class="section-heading"><p class="eyebrow">Controls</p><h2>What companies can track</h2></div><ul data-policy></ul></aside>
+      </section>
+      <section class="panel" id="trips"><div class="section-heading row"><div><p class="eyebrow">Trip operations</p><h2>Active trip and expense reports</h2></div><span class="pill" data-actual></span></div><div class="table-wrap"><table><thead><tr><th>Report</th><th>Traveler</th><th>Destination</th><th>Purpose</th><th>Dates</th><th>Budget</th><th>Actual</th><th>Status</th></tr></thead><tbody data-trips></tbody></table></div></section>
+      <section class="content-grid reports" id="reports"><div class="panel"><div class="section-heading"><p class="eyebrow">Annual reporting</p><h2>Spend by month</h2></div><div class="bar-chart" aria-label="Monthly travel spend chart" data-chart></div></div><div class="panel"><div class="section-heading"><p class="eyebrow">Cost controls</p><h2>Expense category mix</h2></div><div class="category-list" data-categories></div></div></section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
